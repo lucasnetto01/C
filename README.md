@@ -21,12 +21,9 @@ Este perfil é dedicado ao compartilhamento de atividades, projetos acadêmicos 
 - SQL
 - Git e GitHub
 
-## 🎯 Objetivos
+## Objetivos
 
 - Documentar minha evolução como desenvolvedor;
 - Compartilhar conhecimento;
 - Construir um portfólio de projetos;
 - Aplicar boas práticas de Engenharia de Software.
----
-
-⭐ Obrigado por visitar meu perfil!
